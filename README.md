@@ -1,4 +1,4 @@
-<h1 align="center"
+<h1 align="center">
   <a href="https://www.defectdojo.com/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="docs/static/svgs/logo-darkmode.svg">
